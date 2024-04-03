@@ -1,5 +1,7 @@
 ![Foundry 42 Art Test, Daniel Sewell](https://github.com/Ecole-des-Nouvelles-Images/Top-Down-3D-Tech-Titans/assets/62503473/1c1ede96-e5e4-41a8-9dd9-cd201eeaff95)
 
+![sci-fi_7, Oleg_ Ovigon](https://github.com/Ecole-des-Nouvelles-Images/Top-Down-3D-Tech-Titans/assets/62503473/3ae05199-afed-494f-9757-de8dd8e9f1a5)
+
 ![2314ab239411ac3d04af818ede65817e](https://github.com/Ecole-des-Nouvelles-Images/Top-Down-3D-Tech-Titans/assets/62503473/252caa94-73ef-466b-a71f-06204122221d)
 
 ![d4ddd7732ec461e837b02cbe7f9f1ca6](https://github.com/Ecole-des-Nouvelles-Images/Top-Down-3D-Tech-Titans/assets/62503473/fc9d7db5-0b1b-4e73-9942-62039e2bd28d)
