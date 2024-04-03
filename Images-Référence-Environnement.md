@@ -13,5 +13,3 @@
 ![LethalPosters](https://github.com/Ecole-des-Nouvelles-Images/Top-Down-3D-Tech-Titans/assets/62503473/db1d2e42-55eb-4b8b-8c92-fa3b3ac9eed3)
 
 ![téléchargé](https://github.com/Ecole-des-Nouvelles-Images/Top-Down-3D-Tech-Titans/assets/62503473/9b412d74-19e9-43cd-8dc1-6a718869a3a1)
-
-![sci-fi_7, Oleg_ Ovigon](https://github.com/Ecole-des-Nouvelles-Images/Top-Down-3D-Tech-Titans/assets/62503473/3ae05199-afed-494f-9757-de8dd8e9f1a5)
