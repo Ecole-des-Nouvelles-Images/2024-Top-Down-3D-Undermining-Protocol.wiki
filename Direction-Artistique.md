@@ -34,3 +34,8 @@
 # Deep Rock Galactic
 
 ![DRG](https://github.com/Ecole-des-Nouvelles-Images/Top-Down-3D-Tech-Titans/assets/62503473/3516bb5b-39f0-450c-908a-4d468b473de2)
+
+# Outer Wilds
+
+![outerWilds](https://github.com/Ecole-des-Nouvelles-Images/Top-Down-3D-Tech-Titans/assets/62503473/1fd36f99-280c-4b5e-88d5-cb530831c39d)
+
