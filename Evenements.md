@@ -1,0 +1,90 @@
+Les Événements
+
+
+Plusieurs événements portent atteinte au bon fonctionnement du submersible. Certains sont associés à des modules, comme l’oxygène ou la pression, d'autres à des évènements extérieurs comme les attaques de monstres ou les courants marins.
+
+Les modules changent de place à chaque nouvelle partie et se trouvent donc à différents emplacements.
+
+LES ÉVÉNEMENTS DE NAVIGATION : 
+
+Regroupant tous les événements présents dans chacune des phases de jeu, le forage ou l’extraction, ces tâches constituent le quotidien du gameplay.
+
+Le niveau d’oxygène : 
+
+Manuellement, un joueur doit ajuster le niveau d’oxygène sur le module d’oxygène. Si le niveau n’est pas ajusté, les joueurs commencent à être ralenti et meurent au bout d’un certain temps. 
+
+Il y a deux grosses bouteilles d’oxygène pour tout le submersible, pour ajuster le niveau d’oxygène, il faudra enlever l’une après l’autre les bouteilles, les amener jusqu’au réservoir d’oxygène, et les remplir en maintenant un bouton. 
+
+Les joueurs peuvent lâcher les bouteilles d’oxygène à n’importe quel moment, mais cela ralentit les joueurs et crée un obstacle en plus. Une fois la bouteille remplie, il faudra retourner la déposer dans la station du niveau d’oxygène.
+
+Le niveau de pression :
+
+Manuellement, un joueur doit ajuster le niveau du module de pression. Si le niveau n’est pas ajusté, cela causera des brèches. Pour ajuster le niveau de pression, en fonction de si le joueur tire à droite (D par exemple) ou gauche (Q par exemple), le levier va se tourner. Le but est de garder le levier au centre.
+S’il lâche le levier, il retourne petit à petit à sa position initiale, au milieu (15 secondes par exemple). Si le joueur remet le levier au centre, il est à nouveau à sa position initiale.
+
+Les brèches : 
+
+Elles sont causées par une pression trop élevée ou un impact (attaque de créature, vitesse de descente trop rapide…). Elles doivent être réparées. Réparer une brèche prend environ 5 secondes, et le joueur doit rester appuyer sur le bouton. Si le joueur lâche le bouton de réparation, le niveau de répartition reste le même pour être repris, mais la brèche n’est pas colmatée.
+
+Une brèche peut aussi être causée par un monstre, auquel cas les joueurs doivent d'abord saisir la hache et faire fuire le tentacule, puis colmaté la brèche. La tentacule est un ennemi qui peut attraper et tuer les joueurs en les entraînant en dehors du submersible.
+
+Chaque brêche fait valser les personnages en ragdoll et fait trembler la caméra pour s’annoncer, apporter du feedback aux joueurs et générer des situations hasardeuses.
+
+L’eau : 
+
+L’eau est un élément causé par des brèches. Elle peut remplir l’intégralité du submersible, et les joueurs sont ralentis à l’intérieur. Elle peut être évacuée par des écoutilles. Pour utiliser les écoutilles, il faut maintenir un bouton appuyé.
+
+Générateur :
+
+Manuellement, un joueur doit recharger une dynamo du module générateur en faisant un mouvement circulaire avec ses touches (ZQSD-S…), si le générateur s'éteint, les systèmes ne sont plus opérationnels jusqu’à ce qu’il soit relancé (Écran de contrôle, la navigation, le niveau d’oxygène et la lumière (il n’y aura que des petites lumières rouges)).
+
+Lorsque le générateur est éteint, les brèches de collision et de monstres ne peuvent plus arriver jusqu’à son re-lancement (puisque le submersible ne bouge plus et n’émet plus de lumière.
+
+
+
+
+
+Lance-torpille : 
+
+Le lance torpille est un élément essentiel de défense contre les créatures sous-marines et les forces maléfiques de l’Imperatorium. Un ou plusieurs joueurs doivent prendre dans le dépôt une torpille pour aller la charger dans le lance-torpille. Il est nécessaire que le ou les joueurs maintiennent le bouton de sélection appuyer pour porter la torpille. En fonction du nombre de joueurs portant la torpille, la speed pour la déplacer augmentera. Un joueur doit ensuite interagir avec l’écran du lance torpille qui s'allume, indiquant qu’une interaction est possible. Il devra exécuter un QTE pour désactiver la sécurité, et enfin appuyer sur un bouton pour confirmer le lancer de la torpille. La torpille touchera forcément sa cible. Si le joueur rate le QTE, il a la possibilité de recommencer.
+
+LES ÉVÉNEMENT  DE FORAGE : 
+
+Les évènements unique à la première phase, le forage.
+
+La foreuse : 
+
+L’objectif principal, un joueur doit déplacer le bras et forer autour du minerai sur l’interface principale, il doit ensuite récupérer à l’aide de la pince.
+
+Si le joueur fore trop rapidement (il appuie trop longtemps sur l’input de forage), ou qu’il fore le minerai trop directement, le bras s’enraye.
+
+L’enrayement :
+
+Un joueur doit exécuter une série de manipulations(QTE) afin de réparer le bras et de compléter la mission principale.
+
+
+
+
+
+
+
+
+
+
+LES ÉVÉNEMENTS  DE REMONTER: 
+
+Les événements uniques à la phase de remonter.
+
+Navigation :
+
+Un joueur doit diriger le vaisseau dans sa remontée, il à accès à l'angle, l’accélération et au freinage du submersible, il peut également activer les boosters.
+
+Ce joueur doit faire remonter le vaisseau à la surface, en manoeuvrant autour de récifs, de mines et de courants marins.
+
+Boosters :
+
+Les boosters sont un élément essentiel à prendre en compte lors de l'ascension après avoir miné les ressources. Il y a deux boosters dans le vaisseau, ils sont affichés par une jauge au-dessus de leurs boutons respectifs.
+
+Les boosters permettent de remonter plus rapidement lorsqu’ils sont activés, offrant davantage de vitesse au pilote mais moins de manoeuvrabilité. Activé un booster peut permettre de semer les monstres et de les dégager des brèches, percuter un récif à grande vitesse endommage considérablement le vaisseau et enverra tous les joueurs valser.
+
+Recharger un booster nécessite l’action d’un joueur sur le bouton correspondant, un booster doit être rechargé d’une traite.
