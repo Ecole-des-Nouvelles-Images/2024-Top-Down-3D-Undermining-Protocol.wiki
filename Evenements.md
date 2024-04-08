@@ -32,9 +32,14 @@ S’il lâche le levier, il se dérègle petit à petit vers la droite ou la gau
 
 ### Les brèches : 
 
+- 1 à 4 joueurs, 
+
 Elles sont causées par une pression trop élevée ou un impact (attaque de créature, vitesse de descente trop rapide…). Elles doivent être réparées. Réparer une brèche prend environ 5 secondes, et le joueur doit rester appuyer sur le bouton. Si le joueur lâche le bouton de réparation, le niveau de répartition reste le même pour être repris, mais la brèche n’est pas colmatée.
 
-Une brèche peut aussi être causée par un monstre, auquel cas les joueurs doivent d'abord saisir la hache et faire fuire le tentacule, puis colmaté la brèche. La tentacule est un ennemi qui peut attraper et tuer les joueurs en les entraînant en dehors du submersible.
+EN SURSIS
+
+--- _Une brèche peut aussi être causée par un monstre, auquel cas les joueurs doivent d'abord saisir la hache et faire fuire le tentacule, puis colmaté la brèche. La tentacule est un ennemi qui peut attraper et tuer les joueurs en les entraînant en dehors du submersible. _---
+
 
 Chaque brèche fait valser les personnages en ragdoll et fait trembler la caméra pour s’annoncer, apporter du feedback aux joueurs et générer des situations hasardeuses.
 
