@@ -32,7 +32,7 @@ S’il lâche le levier, il se dérègle petit à petit vers la droite ou la gau
 
 ### Les brèches : 
 
-- 1 à 4 joueurs, est active tant qu'elle n'est pas réparée(5s), emplacement de la brèche (mur gauche, droit ou arrière).
+- 1 à 4 Joueurs, est active tant qu'elle n'est pas réparée(5s), emplacement de la brèche (mur gauche, droit ou arrière).
 
 Chaque brèche fait valser les personnages en ragdoll et fait trembler la caméra pour s’annoncer, apporter du feedback aux joueurs et générer des situations hasardeuses.
 
@@ -44,7 +44,7 @@ _Une brèche peut aussi être causée par un monstre, auquel cas les joueurs doi
 
 ### L’eau : 
 
-- 1 à 4 joueurs, 2 minutes / le nombre de brèches activent, module des écoutilles.
+- 1 à 4 Joueurs, 2 minutes / le nombre de brèches activent, module des écoutilles.
 
 L’eau est un élément causé par des brèches. Elle peut remplir l’intégralité du submersible, et les joueurs sont ralentis à l’intérieur. Elle peut être évacuée par des écoutilles. Pour utiliser les écoutilles, il faut maintenir un bouton appuyé.
 
@@ -52,7 +52,7 @@ Si l'eau n'est pas évacué rapidement, le niveau d'air baisse et tombe à 0, et
 
 ### Générateur :
 
-- 2 joueurs(nombre fixe), 10 secondes de dynamo, module du générateur.
+- 2 Joueurs (nombre fixe), 10 secondes de dynamo, module du générateur.
 
 Manuellement, un joueur doit recharger une dynamo du module générateur en faisant un mouvement circulaire avec ses touches (ZQSD-S…), si le générateur s'éteint, les systèmes ne sont plus opérationnels jusqu’à ce qu’il soit opérationnel(Écran de contrôle, la navigation, le niveau d’oxygène et la lumière (il n’y aura que des petites lumières rouges)). Lorsque tout les systèmes sont allumés, le deuxième joueur doit tirer le levier afin de valider le re-lancement du générateur.
 
@@ -64,7 +64,7 @@ Lorsque le générateur est éteint, les brèches de collision et de monstres ne
 
 ### Lance-torpille : 
 
-- 2 à 4 joueurs, 1 tireur, et 1 à 3 porteurs, module des torpilles et du canon, uniquement utilisable contre les monstres.
+- 2 à 4 Joueurs, 1 Tireur, et 1 à 3 Porteurs, module des torpilles et du canon, uniquement utilisable contre les monstres.
 
 Le lance torpille est un élément essentiel de défense contre les créatures sous-marines et les forces maléfiques de l’Imperatorium. Un ou plusieurs joueurs doivent prendre dans le dépôt une torpille pour aller la charger dans le lance-torpille. Il est nécessaire que le ou les joueurs maintiennent le bouton de sélection appuyer pour porter la torpille. En fonction du nombre de joueurs portant la torpille, la vitesse du groupe pour la déplacer augmentera. Un joueur doit ensuite interagir avec l’écran du lance torpille qui s'allume, indiquant qu’une interaction est possible. Il devra exécuter un QTE pour désactiver la sécurité, et enfin appuyer sur un bouton pour confirmer le lancer de la torpille. La torpille touchera forcément sa cible. Si le joueur rate le QTE, il a la possibilité de recommencer.
 
