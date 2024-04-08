@@ -1,7 +1,7 @@
 # Les Événements
 
 
-Plusieurs événements portent atteinte au bon fonctionnement du submersible. Certains sont associés à des modules, comme l’oxygène ou la pression, d'autres à des évènements extérieurs comme les attaques de monstres ou les courants marins. eee
+Plusieurs événements portent atteinte au bon fonctionnement du submersible. Certains sont associés à des modules, comme l’oxygène ou la pression, d'autres à des évènements extérieurs comme les attaques de monstres ou les courants marins.
 
 Les modules changent de place à chaque nouvelle partie et se trouvent donc à différents emplacements.
 
