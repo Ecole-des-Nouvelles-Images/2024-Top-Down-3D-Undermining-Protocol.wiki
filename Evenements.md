@@ -13,7 +13,7 @@ Ils doivent se résoudre seul ou a plusieurs, souvent dans une limite de temps.
 
 ### Le niveau d’oxygène : 
 
-- 1 à 2 Joueurs, 5 secondes allé et 5 secondes retour, 30s de rechargement par bombonnes, 2 minutes d'air par bombonnes.
+- 1 à 2 Joueurs, 5 secondes allé et 5 secondes retour, 30s de rechargement par bombonnes, 2 minutes d'air par bombonnes, module d'oxygène et de rechargement.
 
 Manuellement, un joueur doit ajuster le niveau d’oxygène sur le module d’oxygène. Si le niveau n’est pas ajusté, les joueurs commencent à être ralenti et meurent au bout d’un certain temps. 
 
@@ -25,14 +25,16 @@ Les joueurs sont ralenties sans oxygènes et ne peuvent pas survivre plus de 1 m
 
 ### Le niveau de pression :
 
-- 1 à 2 Joueurs, se dérègle continuellement, commence à causer des brèches à partir d'une minute.
+- 1 à 2 Joueurs, se dérègle continuellement, commence à causer des brèches à partir d'une minute, module de pression.
 
 Manuellement, un joueur doit ajuster le niveau du module de pression. Si le niveau n’est pas ajusté, cela causera des brèches. Pour ajuster le niveau de pression, en fonction de si le joueur tire à droite (D par exemple) ou gauche (Q par exemple), le levier va se tourner. Le but est de garder le levier au centre.
 S’il lâche le levier, il se dérègle petit à petit vers la droite ou la gauche aléatoirement, remettre le levier au centre prend en moyenne 15s seul, 5s à deux.
 
 ### Les brèches : 
 
-- 1 à 4 joueurs, 
+- 1 à 4 joueurs, est active tant qu'elle n'est pas réparée(5s), emplacement de la brèche (mur gauche, droit ou arrière).
+
+Chaque brèche fait valser les personnages en ragdoll et fait trembler la caméra pour s’annoncer, apporter du feedback aux joueurs et générer des situations hasardeuses.
 
 Elles sont causées par une pression trop élevée ou un impact (attaque de créature, vitesse de descente trop rapide…). Elles doivent être réparées. Réparer une brèche prend environ 5 secondes, et le joueur doit rester appuyer sur le bouton. Si le joueur lâche le bouton de réparation, le niveau de répartition reste le même pour être repris, mais la brèche n’est pas colmatée.
 
@@ -40,12 +42,9 @@ _EN SURSIS_
 
 _Une brèche peut aussi être causée par un monstre, auquel cas les joueurs doivent d'abord saisir la hache et faire fuir le tentacule, puis colmaté la brèche. La tentacule est un ennemi qui peut attraper et tuer les joueurs en les entraînant en dehors du submersible._
 
-
-Chaque brèche fait valser les personnages en ragdoll et fait trembler la caméra pour s’annoncer, apporter du feedback aux joueurs et générer des situations hasardeuses.
-
 ### L’eau : 
 
-- 1 à 4 joueurs, 2 minutes / le nombre de brèches activent.
+- 1 à 4 joueurs, 2 minutes / le nombre de brèches activent, module des écoutilles.
 
 L’eau est un élément causé par des brèches. Elle peut remplir l’intégralité du submersible, et les joueurs sont ralentis à l’intérieur. Elle peut être évacuée par des écoutilles. Pour utiliser les écoutilles, il faut maintenir un bouton appuyé.
 
@@ -53,7 +52,7 @@ Si l'eau n'est pas évacué rapidement, le niveau d'air baisse et tombe à 0, et
 
 ### Générateur :
 
-- 2 joueurs(nombre fixe), 10 secondes de dynamo.
+- 2 joueurs(nombre fixe), 10 secondes de dynamo, module du générateur.
 
 Manuellement, un joueur doit recharger une dynamo du module générateur en faisant un mouvement circulaire avec ses touches (ZQSD-S…), si le générateur s'éteint, les systèmes ne sont plus opérationnels jusqu’à ce qu’il soit opérationnel(Écran de contrôle, la navigation, le niveau d’oxygène et la lumière (il n’y aura que des petites lumières rouges)). Lorsque tout les systèmes sont allumés, le deuxième joueur doit tirer le levier afin de valider le re-lancement du générateur.
 
@@ -65,7 +64,7 @@ Lorsque le générateur est éteint, les brèches de collision et de monstres ne
 
 ### Lance-torpille : 
 
-- 2 à 4 joueurs, 1 tireur, et 1 à 3 porteurs.
+- 2 à 4 joueurs, 1 tireur, et 1 à 3 porteurs, module des torpilles et du canon, uniquement utilisable contre les monstres.
 
 Le lance torpille est un élément essentiel de défense contre les créatures sous-marines et les forces maléfiques de l’Imperatorium. Un ou plusieurs joueurs doivent prendre dans le dépôt une torpille pour aller la charger dans le lance-torpille. Il est nécessaire que le ou les joueurs maintiennent le bouton de sélection appuyer pour porter la torpille. En fonction du nombre de joueurs portant la torpille, la vitesse du groupe pour la déplacer augmentera. Un joueur doit ensuite interagir avec l’écran du lance torpille qui s'allume, indiquant qu’une interaction est possible. Il devra exécuter un QTE pour désactiver la sécurité, et enfin appuyer sur un bouton pour confirmer le lancer de la torpille. La torpille touchera forcément sa cible. Si le joueur rate le QTE, il a la possibilité de recommencer.
 
@@ -75,7 +74,7 @@ Les évènements unique à la première phase, le forage.
 
 ### La foreuse : 
 
-- 1 Joueur qui contrôle la foreuse, puis la pince.
+- 1 Joueur qui contrôle la foreuse, puis la pince, table centrale.
 
 L’objectif principal, un joueur doit déplacer le bras et forer autour du minerai sur l’interface principale, il doit ensuite récupérer à l’aide de la pince.
 
@@ -83,7 +82,7 @@ Si le joueur fore trop rapidement (il appuie trop longtemps sur l’input de for
 
 ### L’enrayement :
 
-- 1 Joueur.
+- 1 Joueur, module de la foreuse (?).
 
 Un joueur doit exécuter une série de manipulations(QTE) afin de réparer le bras et de compléter la mission principale.
 
@@ -102,14 +101,18 @@ Les événements uniques à la phase de remonter.
 
 ### Navigation :
 
-Un joueur doit diriger le vaisseau dans sa remontée, il à accès à l'angle, l’accélération et au freinage du submersible, il peut également activer les boosters.
+- 1 Joueur, table centrale, toute la durée de la phase de remontée.
+
+Un joueur, le pilote doit diriger le vaisseau dans sa remontée, il à accès à l'angle, l’accélération et au freinage du submersible, il peut quitter son poste mais laisse dans ce cas le vaisseau voguer à la merci des courants de sa direction et de sa vitesse.
 
 Ce joueur doit faire remonter le vaisseau à la surface, en manoeuvrant autour de récifs, de mines et de courants marins.
 
 ### Boosters :
 
+- 1 Joueur différent du pilote, module des Boosters, un booster reste actif 5s maximum
+
 Les boosters sont un élément essentiel à prendre en compte lors de l'ascension après avoir miné les ressources. Il y a deux boosters dans le vaisseau, ils sont affichés par une jauge au-dessus de leurs boutons respectifs.
 
 Les boosters permettent de remonter plus rapidement lorsqu’ils sont activés, offrant davantage de vitesse au pilote mais moins de manoeuvrabilité. Activé un booster peut permettre de semer les monstres et de les dégager des brèches, percuter un récif à grande vitesse endommage considérablement le vaisseau et enverra tous les joueurs valser.
 
-Recharger un booster nécessite l’action d’un joueur sur le bouton correspondant, un booster doit être rechargé d’une traite.
+Recharger un booster nécessite l’action d’un joueur sur le bouton correspondant(5s), un booster doit être rechargé d’une traite, sans interruptions.
