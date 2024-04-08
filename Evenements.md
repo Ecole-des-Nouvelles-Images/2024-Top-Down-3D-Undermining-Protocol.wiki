@@ -7,9 +7,13 @@ Les modules changent de place à chaque nouvelle partie et se trouvent donc à d
 
 ## LES ÉVÉNEMENTS DE NAVIGATION : 
 
-Regroupant tous les événements présents dans chacune des phases de jeu, le forage ou l’extraction, ces tâches constituent le quotidien du gameplay.
+Regroupant tous les événements présents dans chacune des phases de jeu, le forage ou l’extraction, ces évènements constituent le quotidien du gameplay.
+
+Ils doivent se résoudre seul ou a plusieurs, souvent dans une limite de temps.
 
 ### Le niveau d’oxygène : 
+
+- 1 à 2 Joueurs, 5 secondes allé et 5secondes retour, 30s de rechargement par bombonnes, 2 minutes d'air par bombonnes.
 
 Manuellement, un joueur doit ajuster le niveau d’oxygène sur le module d’oxygène. Si le niveau n’est pas ajusté, les joueurs commencent à être ralenti et meurent au bout d’un certain temps. 
 
@@ -17,10 +21,14 @@ Il y a deux grosses bouteilles d’oxygène pour tout le submersible, pour ajust
 
 Les joueurs peuvent lâcher les bouteilles d’oxygène à n’importe quel moment, mais cela ralentit les joueurs et crée un obstacle en plus. Une fois la bouteille remplie, il faudra retourner la déposer dans la station du niveau d’oxygène.
 
+Les joueurs sont ralenties sans oxygènes et ne peuvent pas survivre plus de 1 min sans air.
+
 ### Le niveau de pression :
 
+- 1 à 2 Joueurs, se dérègle continuellement, commence à causer des brèches à partir d'une minute.
+
 Manuellement, un joueur doit ajuster le niveau du module de pression. Si le niveau n’est pas ajusté, cela causera des brèches. Pour ajuster le niveau de pression, en fonction de si le joueur tire à droite (D par exemple) ou gauche (Q par exemple), le levier va se tourner. Le but est de garder le levier au centre.
-S’il lâche le levier, il retourne petit à petit à sa position initiale, au milieu (15 secondes par exemple). Si le joueur remet le levier au centre, il est à nouveau à sa position initiale.
+S’il lâche le levier, il se dérègle petit à petit vers la droite ou la gauche aléatoirement, remettre le levier au centre prend en moyenne 15s seul, 5s à deux.
 
 ### Les brèches : 
 
@@ -28,7 +36,7 @@ Elles sont causées par une pression trop élevée ou un impact (attaque de cré
 
 Une brèche peut aussi être causée par un monstre, auquel cas les joueurs doivent d'abord saisir la hache et faire fuire le tentacule, puis colmaté la brèche. La tentacule est un ennemi qui peut attraper et tuer les joueurs en les entraînant en dehors du submersible.
 
-Chaque brêche fait valser les personnages en ragdoll et fait trembler la caméra pour s’annoncer, apporter du feedback aux joueurs et générer des situations hasardeuses.
+Chaque brèche fait valser les personnages en ragdoll et fait trembler la caméra pour s’annoncer, apporter du feedback aux joueurs et générer des situations hasardeuses.
 
 ### L’eau : 
 
