@@ -40,7 +40,7 @@ Chaque brèche fait valser les personnages en ragdoll et fait trembler la camér
 
 ### L’eau : 
 
-- 1 à 4 joueurs, 2 minutes / le nombre de brèches activent
+- 1 à 4 joueurs, 2 minutes / le nombre de brèches activent.
 
 L’eau est un élément causé par des brèches. Elle peut remplir l’intégralité du submersible, et les joueurs sont ralentis à l’intérieur. Elle peut être évacuée par des écoutilles. Pour utiliser les écoutilles, il faut maintenir un bouton appuyé.
 
@@ -48,7 +48,7 @@ Si l'eau n'est pas évacué rapidement, le niveau d'air baisse et tombe à 0, et
 
 ### Générateur :
 
-- 2 joueurs(nombre fixe), 15 secondes
+- 2 joueurs(nombre fixe), 10 secondes de dynamo.
 
 Manuellement, un joueur doit recharger une dynamo du module générateur en faisant un mouvement circulaire avec ses touches (ZQSD-S…), si le générateur s'éteint, les systèmes ne sont plus opérationnels jusqu’à ce qu’il soit opérationnel(Écran de contrôle, la navigation, le niveau d’oxygène et la lumière (il n’y aura que des petites lumières rouges)). Lorsque tout les systèmes sont allumés, le deuxième joueur doit tirer le levier afin de valider le re-lancement du générateur.
 
@@ -60,7 +60,7 @@ Lorsque le générateur est éteint, les brèches de collision et de monstres ne
 
 ### Lance-torpille : 
 
-2 à 4 joueurs
+- 2 à 4 joueurs, 1 tireur, et 1 à 3 porteurs.
 
 Le lance torpille est un élément essentiel de défense contre les créatures sous-marines et les forces maléfiques de l’Imperatorium. Un ou plusieurs joueurs doivent prendre dans le dépôt une torpille pour aller la charger dans le lance-torpille. Il est nécessaire que le ou les joueurs maintiennent le bouton de sélection appuyer pour porter la torpille. En fonction du nombre de joueurs portant la torpille, la vitesse du groupe pour la déplacer augmentera. Un joueur doit ensuite interagir avec l’écran du lance torpille qui s'allume, indiquant qu’une interaction est possible. Il devra exécuter un QTE pour désactiver la sécurité, et enfin appuyer sur un bouton pour confirmer le lancer de la torpille. La torpille touchera forcément sa cible. Si le joueur rate le QTE, il a la possibilité de recommencer.
 
@@ -70,13 +70,15 @@ Les évènements unique à la première phase, le forage.
 
 ### La foreuse : 
 
-
+- 1 Joueur qui contrôle la foreuse, puis la pince.
 
 L’objectif principal, un joueur doit déplacer le bras et forer autour du minerai sur l’interface principale, il doit ensuite récupérer à l’aide de la pince.
 
 Si le joueur fore trop rapidement (il appuie trop longtemps sur l’input de forage), ou qu’il fore le minerai trop directement, le bras s’enraye.
 
 ### L’enrayement :
+
+- 1 Joueur.
 
 Un joueur doit exécuter une série de manipulations(QTE) afin de réparer le bras et de compléter la mission principale.
 
