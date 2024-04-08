@@ -13,7 +13,7 @@ Ils doivent se résoudre seul ou a plusieurs, souvent dans une limite de temps.
 
 ### Le niveau d’oxygène : 
 
-- 1 à 2 Joueurs, 5 secondes allé et 5secondes retour, 30s de rechargement par bombonnes, 2 minutes d'air par bombonnes.
+- 1 à 2 Joueurs, 5 secondes allé et 5 secondes retour, 30s de rechargement par bombonnes, 2 minutes d'air par bombonnes.
 
 Manuellement, un joueur doit ajuster le niveau d’oxygène sur le module d’oxygène. Si le niveau n’est pas ajusté, les joueurs commencent à être ralenti et meurent au bout d’un certain temps. 
 
