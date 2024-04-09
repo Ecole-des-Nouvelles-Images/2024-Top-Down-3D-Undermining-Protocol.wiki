@@ -13,15 +13,15 @@ Ils doivent se résoudre seul ou a plusieurs, souvent dans une limite de temps.
 
 ### Le niveau d’oxygène : 
 
-- 1 à 2 Joueurs, 5 secondes allé et 5 secondes retour, 30s de rechargement par bombonnes, 2 minutes d'air par bombonnes, module d'oxygène et de rechargement.
+- 1 à 2 Joueurs, 5 secondes allé et 5 secondes retour, 30s de rechargement par bombonnes, 2 minutes d'air par bombonnes, module d'oxygène et de réservoir d'oxygène.
 
 Manuellement, un joueur doit ajuster le niveau d’oxygène sur le module d’oxygène. Si le niveau n’est pas ajusté, les joueurs commencent à être ralenti et meurent au bout d’un certain temps. 
 
-Il y a deux grosses bouteilles d’oxygène pour tout le submersible, pour ajuster le niveau d’oxygène, il faudra enlever l’une après l’autre les bouteilles, les amener jusqu’au réservoir d’oxygène, et les remplir en maintenant un bouton. 
+Il y a deux grosses bouteilles d’oxygène pour tout le submersible, pour ajuster le niveau d’oxygène, il faudra enlever l’une après l’autre les bouteilles, les amener jusqu’au réservoir d’oxygène, et les remplir en maintenant un bouton, puis les ramener au module d'oxygène. 
 
 Les joueurs peuvent lâcher les bouteilles d’oxygène à n’importe quel moment, mais cela ralentit les joueurs et crée un obstacle en plus. Une fois la bouteille remplie, il faudra retourner la déposer dans la station du niveau d’oxygène.
 
-Les joueurs sont ralenties sans oxygènes et ne peuvent pas survivre plus de 1 min sans air.
+Les joueurs sont ralenties sans oxygènes et ne peuvent pas survivre plus de 1 min sans air (sans que le module d'oxygène ne soit remplie).
 
 ### Le niveau de pression :
 
@@ -36,7 +36,7 @@ S’il lâche le levier, il se dérègle petit à petit vers la droite ou la gau
 
 Chaque brèche fait valser les personnages en ragdoll et fait trembler la caméra pour s’annoncer, apporter du feedback aux joueurs et générer des situations hasardeuses.
 
-Elles sont causées par une pression trop élevée ou un impact (attaque de créature, vitesse de descente trop rapide…). Elles doivent être réparées. Réparer une brèche prend environ 5 secondes, et le joueur doit rester appuyer sur le bouton. Si le joueur lâche le bouton de réparation, le niveau de répartition reste le même pour être repris, mais la brèche n’est pas colmatée.
+Elles sont causées par une pression trop élevée ou un impact (attaque de créature, récifs, mines, pression…). Elles doivent être réparées. Réparer une brèche prend environ 5 secondes, et le joueur doit rester appuyer sur le bouton. Si le joueur lâche le bouton de réparation, le niveau de répartition reste le même pour être repris, mais la brèche n’est pas colmatée.
 
 _EN SURSIS_
 
@@ -84,7 +84,7 @@ Si le joueur fore trop rapidement (il appuie trop longtemps sur l’input de for
 
 - 1 Joueur, module de la foreuse (?).
 
-Un joueur doit exécuter une série de manipulations(QTE) afin de réparer le bras et de compléter la mission principale.
+Un joueur doit récupérer la clef à molette et exécuter divers input afin de réparer le bras et de continuer la mission principale.
 
 
 
