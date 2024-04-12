@@ -8,4 +8,4 @@
 
 - La caméra passe à 110% de zoom si les joueurs sont proche de la table.
 
-- La caméra doit avoir pour limite les murs de la pièces, elle ne peut donc bouger que dans un espace limité correspondant à la surface de la pièce.
+- La caméra doit avoir pour limite les murs de la pièces, elle ne peut donc bouger que dans un espace réduit qui doit la limité à la surface de la pièce, elle ne peut pas filmer l'extérieur et doit avoir pour limite les murs.
