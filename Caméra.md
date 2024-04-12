@@ -1,5 +1,3 @@
-# Caméra
-
 - La caméra doit très légèrement bouger en fonction de la position des 4 joueurs, elle n'est pas totalement fixe.
 
 - Si la majorité des joueurs sont à gauche de la salle, elle s'incline vers la gauche, cela fonctionne de même pour toutes les directions.
