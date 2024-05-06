@@ -56,9 +56,9 @@ Si l'eau n'est pas évacué rapidement, elle cause une inondation du submersible
 
 ### Générateur :
 
-- 2 Joueurs (nombre fixe), 10 secondes de dynamo, module du générateur.
+- 1 à 2 Joueurs, 5s de déplacement, 5s de relancement, 45s de rechargement par bombonne, Le générateur s'éteint spontanément selon certaines conditions, module du générateur et de réservoir d’énergie.
 
-Manuellement, les joueur doit recharger les piles du module générateur en faisant un mouvement circulaire avec ses touches (ZQSD-S…), si le générateur s'éteint, les systèmes ne sont plus opérationnels jusqu’à ce qu’il soit opérationnel(Écran de contrôle, la navigation, le niveau d’oxygène et la lumière (il n’y aura que des petites lumières rouges)). Lorsque tout les systèmes sont allumés, le deuxième joueur doit tirer le levier afin de valider le re-lancement du générateur.
+Manuellement, les joueurs doivent recharger les piles du module générateur en faisant un allez retour, si le générateur s'éteint, les systèmes ne sont plus opérationnels jusqu’à ce qu’il soit opérationnel(Écran de contrôle, la navigation, le niveau d’oxygène et la lumière (il n’y aura que des petites lumières rouges)). Lorsque tout les systèmes sont allumés, le deuxième joueur doit tirer le levier afin de valider le re-lancement du générateur.
 
 Lorsque le générateur est éteint, les brèches de collision et de monstres ne peuvent plus arriver jusqu’à son re-lancement (puisque le submersible ne bouge plus et n’émet plus de lumière).
 
@@ -68,9 +68,9 @@ Lorsque le générateur est éteint, les brèches de collision et de monstres ne
 
 ### Lance-torpille : 
 
-- 2 à 4 Joueurs, 1 Tireur, et 1 à 3 Porteurs, module des torpilles et du canon, uniquement utilisable contre les monstres.
+- 2 à 4 Joueurs, 1 Tireur, et 1 à 3 Porteurs (5s), module des torpilles et du canon, uniquement utilisable contre les monstres.
 
-Le lance torpille est un élément essentiel de défense contre les créatures sous-marines et les forces maléfiques de l’Imperatorium. Un ou plusieurs joueurs doivent prendre dans le dépôt une torpille pour aller la charger dans le lance-torpille. Il est nécessaire que le ou les joueurs maintiennent le bouton de sélection appuyer pour porter la torpille. En fonction du nombre de joueurs portant la torpille, la vitesse du groupe pour la déplacer augmentera. Un joueur doit ensuite interagir avec l’écran du lance torpille qui s'allume, indiquant qu’une interaction est possible. Il devra exécuter un QTE pour désactiver la sécurité, et enfin appuyer sur un bouton pour confirmer le lancer de la torpille. La torpille touchera forcément sa cible. Si le joueur rate le QTE, il a la possibilité de recommencer.
+Le lance torpille est un élément essentiel de défense contre les créatures sous-marines et les forces maléfiques de l’Imperatorium. Un ou plusieurs joueurs doivent prendre dans le dépôt une torpille pour aller la charger dans le lance-torpille. Un joueur doit ensuite interagir avec l’écran du lance torpille qui s'allume, indiquant qu’une interaction est possible. Il devra exécuter un QTE pour désactiver la sécurité, et enfin appuyer sur un bouton pour confirmer le lancer de la torpille. La torpille touchera forcément sa cible. Si le joueur rate le QTE, il a la possibilité de recommencer.
 
 ## LES ÉVÉNEMENT  DE FORAGE : 
 
@@ -88,7 +88,7 @@ Si le joueur fore trop rapidement (il appuie trop longtemps sur l’input de for
 
 - 1 Joueur, module de la foreuse (?).
 
-Un joueur doit récupérer la clef à molette et exécuter divers input afin de réparer le bras et de continuer la mission principale.
+Un joueur doit exécuter divers input afin de réparer le bras et de continuer la mission principale.
 
 
 
@@ -109,14 +109,17 @@ Les événements uniques à la phase de remonter.
 
 Un joueur, le pilote doit diriger le vaisseau dans sa remontée, il à accès à l'angle, l’accélération et au freinage du submersible, il peut quitter son poste mais laisse dans ce cas le vaisseau voguer à la merci des courants de sa direction et de sa vitesse.
 
-Ce joueur doit faire remonter le vaisseau à la surface, en manoeuvrant autour de récifs, de mines et de courants marins.
+Ce joueur doit faire remonter le vaisseau à la surface, en manœuvrant autour de récifs, de mines et de courants marins.
+
+
+_EN SURSIS_
 
 ### Boosters :
 
-- 1 Joueur différent du pilote, module des Boosters, un booster reste actif 5s maximum
+_- 1 Joueur différent du pilote, module des Boosters, un booster reste actif 5s maximum_
 
-Les boosters sont un élément essentiel à prendre en compte lors de l'ascension après avoir miné les ressources. Il y a deux boosters dans le vaisseau, ils sont affichés par une jauge au-dessus de leurs boutons respectifs.
+_Les boosters sont un élément essentiel à prendre en compte lors de l'ascension après avoir miné les ressources. Il y a deux boosters dans le vaisseau, ils sont affichés par une jauge au-dessus de leurs boutons respectifs._
 
-Les boosters permettent de remonter plus rapidement lorsqu’ils sont activés, offrant davantage de vitesse au pilote mais moins de manoeuvrabilité. Activé un booster peut permettre de semer les monstres et de les dégager des brèches, percuter un récif à grande vitesse endommage considérablement le vaisseau et enverra tous les joueurs valser.
+_Les boosters permettent de remonter plus rapidement lorsqu’ils sont activés, offrant davantage de vitesse au pilote mais moins de manœuvrabilité. Activé un booster peut permettre de semer les monstres et de les dégager des brèches, percuter un récif à grande vitesse endommage considérablement le vaisseau et enverra tous les joueurs valser._
 
-Recharger un booster nécessite l’action d’un joueur sur le bouton correspondant(5s), un booster doit être rechargé d’une traite, sans interruptions.
+_Recharger un booster nécessite l’action d’un joueur sur le bouton correspondant(5s), un booster doit être rechargé d’une traite, sans interruptions._
