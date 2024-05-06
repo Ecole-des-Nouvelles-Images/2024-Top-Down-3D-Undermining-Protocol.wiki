@@ -112,9 +112,9 @@ Un joueur, le pilote doit diriger le vaisseau dans sa remontée, il à accès à
 Ce joueur doit faire remonter le vaisseau à la surface, en manœuvrant autour de récifs, de mines et de courants marins.
 
 
-_EN SURSIS_
-
 ### Boosters :
+
+_EN SURSIS_
 
 _- 1 Joueur différent du pilote, module des Boosters, un booster reste actif 5s maximum_
 
